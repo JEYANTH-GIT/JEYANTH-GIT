@@ -42,16 +42,19 @@ Turning raw data into meaningful insights through data analysis, visualization, 
 ## 📂 Featured Projects
 
 ### 🏏 IPL Performance Analysis – RCB
+
 - Analyzed Royal Challengers Bangalore's IPL performance using MySQL.
 - Explored player statistics, win percentages, toss decisions, and match trends.
 - Applied SQL joins, aggregate functions, subqueries, and window functions.
 
 ### 📞 AstroSage Call Center Performance Analysis
+
 - Analyzed call center operations using Microsoft Excel.
 - Evaluated customer satisfaction, astrologer performance, and earnings.
 - Developed interactive dashboards using Pivot Tables, Pivot Charts, and Slicers.
 
 ### 🏥 Hospital Data Analysis
+
 - Analyzed hospital operational data using Power BI, MySQL, and Excel.
 - Created interactive dashboards to explore hospital performance and patient-related metrics.
 
@@ -69,9 +72,9 @@ Turning raw data into meaningful insights through data analysis, visualization, 
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jeyanth._.siva)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jeyanth-siva/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeyanth-siva/)
 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeyanthsivaa2004@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeyanthsivaa2004@gmail.com)
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/916383554331)
 
