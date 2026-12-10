@@ -64,7 +64,6 @@ Turning raw data into meaningful insights through data analysis, visualization, 
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JEYANTH-GIT&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JEYANTH-GIT&theme=tokyonight&hide_border=true&layout=compact)
 
 ---
 
